@@ -15,7 +15,7 @@ export default function App() {
 
     try {
       const response = await axios.post(
-        "http://127.0.0.1:8000/research",
+        "https://ai-research-assistant-x3p9.onrender.com/research",
         {
           query: query,
         }
